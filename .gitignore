@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+ecocycle.sqlite3
+ecocycle.sqlite3-shm
+ecocycle.sqlite3-wal
